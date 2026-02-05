@@ -27,4 +27,15 @@ function cartItemTemplate(item) {
   return newItem;
 }
 
+//Clear Cart Button
+function clearCart() {
+  localStorage.removeItem("so-cart"); 
+  renderCartContents();
+}
+
+const clearBtn = document.getElementById("clear-cart");
+if (clearBtn) {
+  clearBtn.addEventListener("click", clearCart);
+}
+
 renderCartContents();
