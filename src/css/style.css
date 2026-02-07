@@ -452,6 +452,26 @@ menu {
   font-weight: bold;
 }
 
+/* ***************** Checkout Form Page Style ************************** */
+
+.alert {
+  width: 100%;
+  max-width: 300px;
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  text-transform: capitalize;
+  font-family: Playfair Display, Verdana, Geneva, Tahoma, sans-serif;
+  background-color: var(--primary-color);
+  align-items: center;
+  color:#0d1b2a;
+}
+
+.alert span{
+  cursor: pointer;
+  padding: 10px;
+  
+}
 .checkout-out {
   width: 100%;
   max-width: 600px;
@@ -481,7 +501,7 @@ form[name="checkout"] {
 
   & legend {
     font-weight: 700;
-    color: var(--secondary-color);
+    color: var(--dark-grey);
   }
 
   & label {
@@ -523,8 +543,6 @@ form[name="checkout"] {
     font-weight: 600;
   }
 
- 
-
 }
 
 #checkoutSubmit {
@@ -540,6 +558,16 @@ form[name="checkout"] {
   &:hover {
     background-color: var(--tertiary-color);
   }
+ }
+
+ /* ***************** Success Page ************ */
+ .success-page {
+  width: 100%;
+  max-width: 600px;
+  margin: 20% auto;
+  text-align: center;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 1.2rem;
  }
 
 
