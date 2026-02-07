@@ -1,4 +1,4 @@
-import{l as v,g as d,s as c,d as u}from"./utils-d2So7emT.js";v();function i(){const t=d("so-cart")||[];if(t.length===0){document.querySelector(".cart-list").innerHTML="<p>Your cart is empty</p>";return}const e=t.map(r=>y(r));document.querySelector(".cart-list").innerHTML=e.join("")}const m=[];function y(t){if(!t||!t.Images||m.includes(t.Id))return"";m.push(t.id);const e=new Intl.NumberFormat("de-DE",{style:"currency",currency:"EUR"}).format(Number(t.FinalPrice*t.quantity)*.85);return`<li class="cart-card divider">
+import{l as v,g as d,s as c,d as u}from"./utils-DyuXjGZC.js";v();function i(){const t=d("so-cart")||[];if(t.length===0){document.querySelector(".cart-list").innerHTML="<p>Your cart is empty</p>";return}const e=t.map(r=>y(r));document.querySelector(".cart-list").innerHTML=e.join("")}const m=[];function y(t){if(!t||!t.Images||m.includes(t.Id))return"";m.push(t.id);const e=new Intl.NumberFormat("de-DE",{style:"currency",currency:"EUR"}).format(Number(t.FinalPrice*t.quantity)*.85);return`<li class="cart-card divider">
   <div class = "productContainer">
     <a href="#" class="cart-card__image">
       <img

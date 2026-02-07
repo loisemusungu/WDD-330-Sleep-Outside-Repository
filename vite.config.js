@@ -13,6 +13,7 @@ export default defineConfig({
         checkout: "src/checkout/index.html",
         product_listing: "src/product_listing/index.html",
         product_pages: "src/product_pages/index.html",
+        success_page: "src/checkout/success.html"
       },
     },
   },
